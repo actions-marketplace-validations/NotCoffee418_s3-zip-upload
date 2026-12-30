@@ -28,7 +28,7 @@
   "homepage": "https://github.com/NotCoffee418/s3-zip-upload#readme",
   "devDependencies": {
     "@actions/exec": "^3.0.0",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "dotenv": "^18.0.9",
     "eslint": "^10.13.0",
     "neostandard": "^0.14.1"
